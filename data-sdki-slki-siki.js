@@ -49,3 +49,15 @@ window.ASKEPKITA_DATA = {
     }
   ]
 };
+// Tambahkan ke dalam dsTags:
+    "Mengeluh nyeri",
+    "Nyeri akut",
+    "Sulit tidur karena nyeri",
+
+    // Tambahkan ke dalam doTags:
+    "Tampak meringis",
+    "Bersikap protektif",
+    "Gelisah",
+    "Frekuensi nadi meningkat",
+    "Tekanan darah meningkat",
+    "Diaforesis"
